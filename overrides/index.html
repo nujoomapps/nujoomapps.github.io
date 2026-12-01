@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NujoomApps – live demos of app source code</title>
+<meta name="description" content="Try the apps before you buy the source code: Arabic dictionaries (al-Qamus al-Muhit, Lisan al-Arab), al-Qawafi rhyme finder, First Words for kids and Secret SMS encryption. HTML/JS + iOS/Android projects by NujoomApps.">
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.55 -apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:#1c2430;background:#f5f6fa}
+a{color:#1f5fbf}
+header{background:linear-gradient(135deg,#1b2b3a,#2d4a6b);color:#fff;padding:48px 20px 40px;text-align:center}
+header h1{margin:0 0 8px;font-size:34px}
+header p{margin:0 auto;max-width:720px;opacity:.9}
+main{max-width:1060px;margin:0 auto;padding:28px 16px 40px}
+h2{font-size:24px;margin:36px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:#fff;border-radius:14px;padding:18px;box-shadow:0 2px 10px rgba(20,30,50,.08);display:flex;flex-direction:column}
+.card .top{display:flex;gap:14px;align-items:center;margin-bottom:10px}
+.card img{width:64px;height:64px;border-radius:14px;flex:none}
+.card h3{margin:0;font-size:18px}
+.card .tag{font-size:13px;color:#5b6676}
+.card p{margin:6px 0 14px;font-size:15px;flex:1}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btn{display:inline-block;padding:8px 13px;border-radius:8px;text-decoration:none;font-size:14px;font-weight:600}
+.try{background:#1f8a4c;color:#fff}
+.buy{background:#eef2f8;color:#1c2430}
+.note{background:#fff7e0;border:1px solid #f0dca0;border-radius:12px;padding:16px 18px}
+footer{text-align:center;color:#6b7585;font-size:14px;padding:20px}
+</style>
+</head>
+<body>
+<header>
+  <h1>NujoomApps – try the apps</h1>
+  <p>Live demos of the app source code we sell. Every app is plain HTML/JavaScript wrapped in a native iOS / Android project, so you can build the app, run it as a website, or both. No server, database or PHP needed.</p>
+</header>
+<main>
+
+<h2>Live demos</h2>
+<div class="grid">
+
+  <div class="card" id="al-qamus">
+    <div class="top"><img src="img/al-qamus.png" alt=""><div><h3>al-Qamus al-Muhit</h3><div class="tag">Arabic dictionary · Cordova iOS + Android + web</div></div></div>
+    <p>The classic dictionary of al-Fayruzabadi: 11,007 entries in 28 chapters, letter index and fast offline search (all / any words / exact phrase, harakat-insensitive). The demo includes the first 2 chapters.</p>
+    <div class="btns">
+      <a class="btn try" href="al-qamus/">Try the demo</a>
+      <a class="btn buy" href="https://www.getly.store/product/al-qamus-al-muhit-arabic-dictionary-cordova-app">Buy on Getly</a>
+      <a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a>
+      <a class="btn buy" href="https://codecanyon.net/user/nujoomapps/portfolio">CodeCanyon</a>
+    </div>
+  </div>
+
+  <div class="card" id="lisan-al-arab">
+    <div class="top"><img src="img/lisan-al-arab.png" alt=""><div><h3>Lisan al-Arab</h3><div class="tag">Arabic dictionary · iOS + Mac + web</div></div></div>
+    <p>Ibn Manzur's Lisan al-Arab: 9,329 entries with chapter index and offline search. One shared web folder runs on iPhone, iPad, Mac and in any browser. The demo includes the first 2 chapters.</p>
+    <div class="btns">
+      <a class="btn try" href="lisan-al-arab/">Try the demo</a>
+      <a class="btn buy" href="https://www.getly.store/product/lisan-al-arab-offline-arabic-dictionary-ios-mac">Buy on Getly</a>
+      <a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a>
+      <a class="btn buy" href="https://codecanyon.net/user/nujoomapps/portfolio">CodeCanyon</a>
+    </div>
+  </div>
+
+  <div class="card" id="al-qawafi">
+    <div class="top"><img src="img/al-qawafi.png" alt=""><div><h3>al-Qawafi</h3><div class="tag">Arabic rhyme finder · iOS + web</div></div></div>
+    <p>Rhyming dictionary for Arabic poets: about 18,750 words grouped by their last letter, with filters for و/ي or alif before the rhyme and a quick word filter. The demo includes the first 3 rhyme letters.</p>
+    <div class="btns">
+      <a class="btn try" href="al-qawafi/">Try the demo</a>
+      <a class="btn buy" href="https://www.getly.store/product/al-qawafi-arabic-rhyme-finder-ios-app">Buy on Getly</a>
+      <a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a>
+      <a class="btn buy" href="https://codecanyon.net/user/nujoomapps/portfolio">CodeCanyon</a>
+    </div>
+  </div>
+
+  <div class="card" id="first-words">
+    <div class="top"><img src="img/first-words.png" alt=""><div><h3>First Words</h3><div class="tag">Kids picture &amp; sound app · Cordova iOS + Android</div></div></div>
+    <p>Toddlers tap a picture and hear the word, in English and Arabic. 61 words in 6 topics; add your own words by dropping in a picture and a recording. Full app in the demo – tap a picture to hear it.</p>
+    <div class="btns">
+      <a class="btn try" href="first-words/">Try the demo</a>
+      <a class="btn buy" href="https://www.getly.store/product/100-first-words-kids-picture-and-sound-app">Buy on Getly</a>
+      <a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a>
+    </div>
+  </div>
+
+  <div class="card" id="secret-sms">
+    <div class="top"><img src="img/secret-sms.png" alt=""><div><h3>Secret SMS</h3><div class="tag">AES-256 message encryption · Cordova iOS + Android</div></div></div>
+    <p>Encrypt a message with a password and send it by SMS, email or WhatsApp; the receiver decrypts it with the same password. Everything happens on the device. Full app in the demo.</p>
+    <div class="btns">
+      <a class="btn try" href="secret-sms/">Try the demo</a>
+      <a class="btn buy" href="https://www.getly.store/product/secret-sms-encrypted-messages-ios-app">Buy on Getly</a>
+      <a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a>
+    </div>
+  </div>
+
+</div>
+
+<h2 id="packs">App packs – save with a bundle</h2>
+<div class="grid">
+  <div class="card">
+    <div class="top"><img src="img/edu-pack.png" alt=""><div><h3>Arabic &amp; Islamic Education App Pack</h3><div class="tag">5 offline apps</div></div></div>
+    <p>al-Qamus al-Muhit, Lisan al-Arab, al-Qawafi, Khutoot (Arabic &amp; Urdu calligraphy text) and First Words – for schools, madrasas and Arabic-learning publishers.</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/store/nujoomapps-mwuyehwa">Getly store</a><a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a></div>
+  </div>
+  <div class="card">
+    <div class="top"><img src="img/utility-pack.png" alt=""><div><h3>Photo &amp; Utility App Pack</h3><div class="tag">6 iOS apps</div></div></div>
+    <p>PhotoEditor+ with a ready subscription paywall, Quick Selfie, Instant Call, Secret SMS, BouncyCase and Battery Notifier.</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/store/nujoomapps-mwuyehwa">Getly store</a><a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a></div>
+  </div>
+</div>
+
+<h2 id="more">More app source code</h2>
+<div class="grid">
+  <div class="card"><h3>PhotoEditor+ with subscriptions</h3><p>13-tool photo editor (based on the open-source CLImageEditor) with a ready weekly subscription, 7-day free trial and restore – our own StoreKit code. Also sold by NujoomApps on Codester and CodeCanyon.</p>
+    <div class="btns"><a class="btn buy" href="https://www.codester.com/items/30275/photo-editor-for-ios">Codester</a><a class="btn buy" href="https://codecanyon.net/user/nujoomapps/portfolio">CodeCanyon</a><a class="btn buy" href="https://www.getly.store/store/nujoomapps-mwuyehwa">Getly store</a></div></div>
+  <div class="card"><h3>Khutoot</h3><p>Write Arabic and Urdu text in 5 calligraphy fonts and share it as an image (iOS, Objective-C, SIL OFL fonts).</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/product/khutoot-arabic-and-urdu-calligraphy-text-app">Buy on Getly</a><a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a></div></div>
+  <div class="card"><h3>Quick Selfie</h3><p>Front-camera selfie app with 11 named filters, save and share (iOS).</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/product/quick-selfie-selfie-camera-with-filters-ios-app">Buy on Getly</a><a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a></div></div>
+  <div class="card"><h3>Instant Call</h3><p>Open the app and it calls your favourite contact – one tap, no menus (iOS, Contacts framework).</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/product/instant-call-one-tap-calling-ios-app">Buy on Getly</a><a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a></div></div>
+  <div class="card"><h3>BouncyCase</h3><p>Fun text styler that turns any text into bouncy mixed case for social posts (iOS).</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/product/bouncycase-fun-text-styler-ios-app">Buy on Getly</a><a class="btn buy" href="https://www.codester.com/items/30109/bouncy-case-full-xcode-project">Codester</a></div></div>
+  <div class="card"><h3>Battery Notifier</h3><p>Charge alarm that rings when the battery reaches the level you choose (iOS).</p>
+    <div class="btns"><a class="btn buy" href="https://www.getly.store/product/battery-notifier-charge-alarm-ios-app">Buy on Getly</a><a class="btn buy" href="https://www.codester.com/nujoomapps">Codester</a></div></div>
+</div>
+
+<h2 id="service">Need it installed or rebranded?</h2>
+<div class="note">
+  We can set up any of these apps for you: your app name, icon, colours and bundle ID, a working build for the App Store / Google Play, or the web version on your own hosting.
+  <span id="service-link">Order the <a href="https://www.getly.store/store/nujoomapps-mwuyehwa">Installation &amp; Reskin Service on Getly</a>, or ask in the comments of the item you bought.</span>
+</div>
+
+</main>
+<footer>© NujoomApps (Mufaddal Badri) – also on <a href="https://www.getly.store/store/nujoomapps-mwuyehwa">Getly</a>, <a href="https://www.codester.com/nujoomapps">Codester</a> and <a href="https://codecanyon.net/user/nujoomapps/portfolio">CodeCanyon</a>. Dictionary texts are classical public-domain works; artwork and code by NujoomApps unless noted in each package.</footer>
+</body>
+</html>
