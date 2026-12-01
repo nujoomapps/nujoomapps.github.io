@@ -22,11 +22,12 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Unpack site.zip and apply files from overrides/
+      - name: Unpack site.zip, then overrides/, then extra-*.zip (newest products)
         run: |
           mkdir _site
           unzip -q site.zip -d _site
           if [ -d overrides ]; then cp -r overrides/. _site/; fi
+          for z in extra-*.zip; do [ -f "$z" ] && unzip -q -o "$z" -d _site; done
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
